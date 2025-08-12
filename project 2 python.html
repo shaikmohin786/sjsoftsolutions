@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <title>Project 2</title>
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+      box-sizing: border-box;
+
+      
+    }
+
+    .head{
+        text-align: center;
+        margin-bottom: 70px;
+        padding-top: 50px;
+        margin: 0;
+    
+    }
+    .options{
+        display: flex;
+        justify-content: space-between;
+        margin-left: 30px;
+        margin-right: 50px;
+        
+    }
+
+    .options select{
+        border: 1px solid white;
+        font-size: 15px;
+        padding: 8px;
+        border-radius: 8px;
+        margin-bottom: 30px;
+    }
+
+    .options input{
+        
+        border: 1px solid black;
+        font-size: 15px;
+        padding: 8px;
+        border-radius: 6px;
+    
+    
+    }
+
+    table{
+        width:100%;
+        margin-bottom: 15px;
+        border-collapse: collapse;
+    }
+
+    thead th{
+        padding:10px;
+        border-bottom: 1px solid black;   
+        background-color: rgb(128, 209, 241);  
+    }
+
+    tbody th{
+        padding:10px;
+        border-top: 1px solid black;
+      background-color: rgb(128, 209, 241);  
+
+    }
+
+    td{
+      /*  background-color: chartreuse;  */
+        padding: 8px;
+        border: none;
+    }
+
+
+
+    /*-----scrolling footer----------*/
+    .homebackimage{
+        background-image:url("https://t4.ftcdn.net/jpg/03/58/10/87/240_F_358108785_rNJtmort9m65M3pft5swd7lnKJcTCB8u.jpg");
+        background-size: cover;
+        height:100vh;
+        width:100%;
+        background-repeat: no-repeat;
+        display:grid;
+        place-content: center;
+     
+   
+    }
+    .homebackimageh1{
+        text-align:center;
+        font-size: 40px;
+        color:whitesmoke;
+        margin-bottom: 30px;
+       
+    }
+    .scroll-container{
+        overflow: hidden;
+        width:100%;
+        position: relative;
+    }
+ 
+   
+    .scroll-content{
+        display:flex;
+        padding:30px;
+        gap:30px;
+        animation: scroll 30s linear infinite;
+       
+    }
+ 
+    .homebackimagecolor{
+        background-color:antiquewhite;
+        width:450px;
+        height:350px;
+        padding:30px 30px;
+        border-radius:30px;
+        text-align: center;
+        color:black;
+        border: 2px solid black;
+        flex-shrink: 0;
+        display:grid;
+        place-content: center;
+    }
+    .homebackimagecolor p{
+        font-weight:200;
+        font-size: 17px;
+    }
+    .stars{
+        color:orange;
+        font-size:50px;
+    }
+    .homebackimagecolor h1{
+        font-weight:bold;
+    }
+ 
+    @keyframes scroll{
+        0%{
+            transform: translate(0%);
+        }
+        100%{
+            transform: translate(-230%);
+        }
+    }
+
+/* ---------------footer---------------------*/
+        footer {
+        width: 100%;
+        bottom: 0;
+        background: rgb(2, 2, 7);
+        color: white;
+        font-size: 15px;
+        font-weight: bold;
+        padding: 40px;
+      }
+    
+      .rowside {
+        width: 85%;
+        margin: 30px 100px;
+        display: flex;
+        justify-content: space-between;
+      }
+       .col-1 pre{
+        margin-top: 15px;
+      }
+      .col-1 img{
+        width: 120px;
+        height: 120px;
+        background-color: aliceblue;
+        margin-bottom: -20px;
+        border-radius: 20px;
+        margin-left: 80px;
+      }
+      .col-2 h3{
+        margin-bottom: 50px;
+      }
+      .col-2 ul li {
+        list-style: none;
+        margin-top: 20px;
+      }
+      .col-2 ul li a {
+        text-decoration: none;
+        color: white;
+      }
+
+
+      .col-4 ul li {
+        list-style: none;
+        margin-top: 20px;
+      }
+      .col-4 ul li a {
+        text-decoration: none;
+        color: white;
+      }
+
+       .col-4 h3{
+        margin-bottom: 50px;
+      }
+
+
+        .col-3 h3{
+        margin-bottom: 50px;
+      }
+      .col-3 ul li {
+        list-style: none;
+        margin-top: 20px;
+      }
+      .col-3 ul li a {
+        text-decoration: none;
+        color: white;
+      }
+
+
+      .col-2 ul li a:hover {
+        color: white;
+      }
+
+     /* hr {
+        background-color: rgb(158, 158, 214);
+        border: none;
+        height: 3px;
+      }
+      h4{
+         margin: 10px;
+         margin-left: 170px;
+         background-color: red;
+         padding: 5px;
+         width: 36%;
+         border-radius: 10px;
+         text-align: center;
+      } */
+
+      .col-2 li {
+        transition: transform 0.5s ease;
+      }
+      .col-2 li:hover {
+        transform: translateX(8px);
+      }
+      .col-3 li {
+        transition: transform 0.5s ease;
+      }
+      .col-3 li:hover {
+        transform: translateX(8px);
+      }
+
+      .col-1{
+        margin-top: -40px;
+      }
+
+
+
+
+/*---------------- header-------------------- */
+    .homeheader {
+      background-color: rgba(191, 224, 244, 0.788);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 80px;
+      padding: 0 4%;
+     
+    }
+ 
+    .imgheader {
+      width: 80px;
+      height: 80px;
+    }
+ 
+    .homeheader ul {
+      display: flex;
+      list-style: none;
+    }
+ 
+    .homeheader ul li {
+      position: relative;
+      padding: 10px 30px;
+    }
+ 
+    .homeheader ul li a {
+      text-decoration: none;
+      color: black;
+   
+      font-size: 20px;
+      transition: all 0.3s;
+    }
+ 
+    .homeheader ul li a:hover {
+      color: rgb(0, 0, 0);
+    }
+ 
+    .dropdown {
+      display: none;
+      position: absolute;
+      left: 0;
+      top: 100%;
+      background-color: rgb(37, 110, 155);
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      z-index: 100;
+      overflow: hidden;
+      text-align: center;
+    }
+ 
+    .dropdown ul {
+      display: block;
+      margin: 0;
+      padding: 5px 0;
+    }
+ 
+    .dropdown ul li {
+      width: 180px;
+      padding: 10px;
+      border-bottom: 1px solid #7a9bb0;
+      transition: background-color 0.3s, color 0.3s;
+    }
+ 
+    .dropdown ul li:last-child {
+      border-bottom: none;
+    }
+ 
+    .dropdown ul li a {
+      font-size: 18px;
+      color: white;
+      display: block;
+    }
+ 
+    .dropdown ul li:hover {
+      background-color: white;
+    }
+ 
+    .dropdown ul li:hover a {
+      color: black;
+    }
+ 
+    .homeheader ul li:hover .dropdown {
+      display: block;
+    }
+
+
+    /*-------------------social icons---------------------------*/
+.social-icons {
+  position: fixed;
+  top: 35%;
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  z-index: 1;
+}
+
+.social-icons a {
+  color: black;
+  font-size: 20px;
+  padding: 12px;
+  border-radius: 50%;
+  text-align: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.social-icons a:hover {
+  transform: scale(1.2);
+  background: red;
+}
+    
+  </style>
+</head>
+<body>
+    <div class="homeheader">
+    <img src="image.png" alt="image1" class="imgheader">
+    <ul>
+      <li><a href="my_cards.html">HOME</a></li>
+      <li><a href="About Us.html">ABOUT US</a></li>
+      <li>
+        <a href="#">SERVICES <i class="fas fa-caret-down"></i></a>
+        <div class="dropdown">
+          <ul>
+            <li><a href="internship.html">Intenship</a></li>
+            <li><a href="Paper Publication.html">Publication</a></li>
+            <li><a href="plagiarism.html">Plagiarism</a></li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <a href="#">PROJECTS <i class="fas fa-caret-down"></i></a>
+        <div class="dropdown">
+          <ul>
+            <li><a href="Project 2 java.html">JAVA</a></li>
+            <li><a href="#">PYTHON</a></li>
+            <li><a href="project 2 AI.html">AI</a></li>
+            <li><a href="Project 2 php.html">PHP</a></li>
+          </ul>
+        </div>
+      </li>
+      <li><a href="Contact us.html">CONTACT US</a></li>
+    </ul>
+  </div>
+
+
+    <div class="head">
+    <h1>Python Project List</h1>
+    
+    
+    <div class="options">
+        <div>
+            <label>
+            <select>
+                <option value="25">25</option>
+                <option value="30">30</option>
+                <option value="40">40</option>
+            </select>
+            entries per page
+            </label>
+        </div>
+
+      <div>
+            <label>Search:
+            <input type="text" id="srch" placeholder="search">
+            </label>
+        </div>
+    </div>
+
+    <table>
+        <thead>
+        <tr>
+            <th>Title</th>
+            <th>Domain</th>
+            <th>Front End</th>
+            <th>Database</th>
+        </tr>
+        </thead>
+
+        <tbody>
+        <tr>
+            
+            <td>Smart Traffic Signal System	</td>
+            <td>IoT / AI </td>
+            <td>HTML, CSS, JavaScript </td>
+            <td>Firebase / SQLite</td>
+        </tr>
+        
+        <tr style="background-color: lightblue;">
+            
+            <td>Fake News Detection Using NLP	</td>
+            <td>NLP / Machine Learning	</td>
+            <td>Flask + Bootstrap	</td>
+            <td>MongoDB</td>
+
+        </tr>
+        
+        <tr>
+            
+            <td>AI-Based Resume Ranker for Job Portals	</td>
+            <td>AI / Automation	</td>
+            <td>ReactJS / Flask	</td>
+            <td>PostgreSQL</td>
+        </tr>
+        
+        <tr style="background-color: lightblue;">
+            
+            <td>Real-Time Face Mask Detection	</td>
+            <td>Computer Vision	</td>
+            <td>OpenCV / Flask	</td>
+            <td>SQLite </td>
+        </tr>
+        
+        <tr>
+
+            
+            <td>Blockchain-Based Voting System	</td>
+            <td>Cybersecurity / Blockchain	</td>
+            <td>Django / ReactJS	</td>
+            <td></td>
+        </tr>
+
+         
+            <tr style="background-color: lightblue;">
+
+            
+            <td>AI-Powered Email Spam Classifier	</td>
+            <td>Machine Learning / NLP	</td>
+            <td>Streamlit / Flask	</td>
+            <td>SQLite</td>
+        </tr>
+         
+
+            <tr>
+
+            
+            <td>AI-Driven PDF Reader with Voice Output	</td>
+            <td>Accessibility / AI	</td>
+            <td>Tkinter / PyQt	</td>
+            <td>None</td>
+        </tr>
+         
+        <tr style="background-color: lightblue;">
+
+            
+            <td>Loan Eligibility Prediction System	</td>
+            <td>FinTech / Machine Learning	</td>
+            <td>Flask / Streamlit	</td>
+            <td>SQLite / MySQL</td>
+        </tr>
+         
+        <tr>
+            
+            <td>Earthquake Detection and Alert System	</td>
+            <td>IoT / ML	</td>
+            <td>HTML / JS	</td>
+            <td>Firebase / MySQL</td>
+        </tr>
+         
+            <tr style="background-color: lightblue;">
+
+            
+            <td>Forest Fire Prediction Using Satellite Data	</td>
+            <td>AI / Remote Sensing	</td>
+            <td>Flask / Streamlit	</td>
+            <td>CSV / SQLite</td>
+        </tr>
+         
+        <tr>
+            
+            <td>Python-Based File Encryption System	</td>
+            <td>Cybersecurity / Encryption	</td>
+            <td>Tkinter / CLI	</td>
+            <td>None</td>
+        </tr>
+
+            <tr style="background-color: lightblue;">
+
+            
+            <td>Smart Water Quality Monitoring	</td>
+            <td>IoT / Environment	</td>
+            <td>HTML / JS / Flask	</td>
+            <td>Firebase</td>
+        </tr>
+
+         <tr>
+            <td>	Plant Species Identifier Using Deep Learning </td>
+                <td>	Computer Vision / Botany  </td>
+                  <td> 	Flask / Streamlit  </td>
+                      <td>  	None / Model-Based   </td>
+            
+        </tr>
+
+            <tr style="background-color: lightblue;">
+
+
+        <td>   Resume Generator with PDF Export	  </td>
+        <td>  Productivity / Automation	</td>
+            <td>Flask / Tkinter</td>
+          <td>  	SQLite</td>
+
+            </tr>
+
+            <tr>
+                <td >	Road Accident Detection Using Surveillance Feed	 </td>
+              <td> CV / AI / Safety </td>
+                <td>	OpenCV / Flask	 </td>
+                <td>    SQLite  </td>
+
+            </tr>
+
+            <tr style="background-color: lightblue;">
+
+
+            <td>    Online Proctoring System Using Webcam </td>
+                <td>	AI / Security</td>
+                <td>   	Flask / OpenCV	</td>
+                  <td>     SQLite / Firebas</td>
+
+            </tr>
+
+            <tr>
+               <td>	E-Commerce Product Recommendation Engine </td>
+                  <td> 	Recommender System / AI	</td>
+                 <td>     Django / React</td>
+                   <td>   	PostgreSQL / MongoDB </td>
+            </tr>
+
+                <tr style="background-color: lightblue;">
+
+
+               <td>	Python-Based Currency Converter with Real-Time API  </td>
+                <td>  	FinTech / APIs</td>
+                  <td>     	Tkinter / Flask</td>	
+                   <td>        None / API</td>
+            </tr>
+
+            <tr>
+                <td>	Breast Cancer Detection Using ML </td>
+                   <td>	Healthcare / ML</td>
+                       <td>	Streamlit / Flask</td>
+                           <td>	CSV / SQLite</td>
+            </tr>
+
+            <tr style="background-color: lightblue;">
+
+                <td>	Student Performance Prediction </td>
+                   <td> 	Education / AI </td>
+                       <td> 	Streamlit / Django</td>
+                           <td> 	MySQL / SQLite</td>
+            </tr>
+
+            <tr>
+             <td>   Online Voting System with OTP Verification </td>
+                <td>	Security / Web Dev</td>
+                  <td>	Flask / HTML / JS</td>
+                     <td>  	MySQL / Firebase</td>
+            </tr>
+
+            <tr style="background-color: lightblue;">
+
+                <td>	Image Caption Generator Using Deep Learning  </td>
+                 <td>  	AI / CV / NLP</td>
+                  <td>    	Flask / Streamlit </td>
+                   <td>     	None / Model-Based </td>
+            </tr>
+
+            <tr>
+                <td>	Smart Flood Monitoring System Using IoT </td>
+                    <td>	Environment / IoT </td>
+                     <td>  	HTML / JS </td>
+                      <td>    	Firebase / MySQL  </td>
+            </tr>
+
+            <tr style="background-color: lightblue;">
+
+             <td>  	Personal Finance Tracker with Charts  </td>
+                 <td>  	Finance / Data Viz  </td>
+                    <td>  	Django / ChartJS  </td>
+                       <td>     	SQLite / PostgreSQL  </td>
+            </tr>
+
+            <tr>
+               <td>	Library Management System	  </td>
+                 <td>   Database / CRUD</td>
+                   <td>	Django / HTML</td>
+                    <td>   	MySQL / SQLite </td>
+            </tr>
+
+            <tr style="background-color: lightblue;">
+
+            <th>Title</th>
+            <th>Domain</th>
+            <th>Front End</th>
+            <th>Database</th>
+        </tr>
+        </tbody>
+    </table>
+
+<!----------------------------social icons------------------------------>
+    <div class="social-icons">
+  <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+  <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+  <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+  <a href="https://youtube.com" target="_blank"><i class="fab fa-youtube"></i></a>
+  <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+  </div>
+
+
+      <div class="homebackimage">
+        <h1 class="homebackimageh1"><strong>What Our</strong> Clients Say</h1>
+        <div class="scroll-container">
+
+        <div class="scroll-content">
+<div class="homebackimagecolor">
+<p>"This VIP website projects was a great way to apply the concepts we've been learning in class. It helped solidify my understanding and gave me practical experience."</p>
+<span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+<h1>Sowmya</h1>
+</div>
+<div class="homebackimagecolor">
+<p>"I loved working on this VIP projects. It was a perfect balance of challenging and achievable, and I learned a lot about project management and Time-managemnet"</p>
+<span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+<h1>Rishi</h1>
+</div>
+<div class="homebackimagecolor">
+<p>"This project website was a great learning experience. It allowed me to apply theoretical knowledge to a practical scenario, and I feel much more confident in my skills now."</p>
+<span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+<h1>Suraj</h1>
+</div>
+<div class="homebackimagecolor">
+<p>"I really appreciated the hands-on approach of this project. It was challenging, but it forced me to think critically and problem-solve in real-time."</p>
+<span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+<h1>Sripathi</h1>
+ 
+</div>
+<div class="homebackimagecolor">
+<p>"This project was an eye-opener for me. It highlighted areas where I needed to improve and gave me the opportunity to develop those skills."</p>
+<span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+<h1>Arvind</h1>
+ 
+</div>
+<div class="homebackimagecolor">
+<p>"This VIP website project was incredibly rewarding. I learned a lot about time management and how to break down a complex task into manageable parts."</p>
+<span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+<h1>Meghana</h1>
+ 
+</div>
+ 
+<div class="homebackimagecolor">
+<p>"This project was an eye-opener for me. It highlighted areas where I needed to improve and gave me the opportunity to develop those skills."</p>
+<span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+<h1>Karthik</h1>
+</div>
+
+<div class="homebackimagecolor">
+<p>"This VIP website project was incredibly rewarding. I learned a lot about time management and how to break down a complex task into manageable parts."</p>
+<span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+<h1>Sanjay</h1>
+</div>
+
+<div class="homebackimagecolor">
+<p>""I loved working on this VIP projects. It was a perfect balance of challenging and achievable, and I learned a lot about project management and Time-management"</p>
+<span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+<h1>Satish</h1>
+</div>
+
+<div class="homebackimagecolor">
+<p>"I really appreciated the hands-on approach of this project. It was challenging, but it forced me to think critically and problem-solve in real-time."</p>
+<span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+<h1>Ritikesh</h1>
+</div>
+</div>
+      </div>
+    </div>
+    </div>
+    
+      <footer>
+      <div class="rowside">
+        <div class="col-1">
+          <img src="image.png" alt="logo"/>
+          <pre>
+      
+                 Soft Solutions Projects
+ 
+                 Beside HDFC Bank lane, 
+ 
+                 Chaitanyapuri , Dilsukhnagar, 
+ 
+                 Hyderabad, Telangana 500060
+          </pre
+          >
+        </div>
+        <div class="col-2">
+          <h3>Services</h3>
+          <ul>
+            <li><a href="">Overseas Education</a></li>
+            <li><a href="">Internship</a></li>
+            <li><a href="">Plagarism</a></li>
+            <li><a href="">Paper Publications</a></li>
+          </ul>
+        </div>
+        <div class="col-3">
+          <h3>Projects</h3>
+          <ul>
+            <li><a href="">Java Projects</a></li>
+            <li><a href="">Python Projects</a></li>
+            <li><a href="">Cloud Projects</a></li>
+            <li><a href="">Data Science</a></li>
+          </ul>
+        </div>
+        <div class="col-4">
+          <h3>Contact Us</h3>
+          <ul>
+            <li>+91 93922 38421</li>
+            <li>+91 95814 24063</li>
+            <li>info@sijsoftsolutions.com</li>
+            <li>sjsoftsolutionssj@gmail.com</li>
+          </ul>
+        </div>
+      </div>
+
+      <hr class="background-color: rgb(158, 158, 214);
+        border: none;
+        height: 3px;">
+
+      <h4 style="margin: 10px;
+         margin-left: 170px;
+         background-color: red;
+         padding: 5px;
+         width: 36%;
+         border-radius: 10px;
+         text-align: center;">
+         Copyright © 2025 All Rights Reserved, Design by SJ Team</h4>
+    </footer>
+
+ 
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <title>Project 2</title>
+  </head>
+  <body>
+  <style>
+ 
+    *{
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+      box-sizing: border-box;
+    }
+    .products {
+    padding: 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+ 
+.product-card {
+    border: 1px solid #eee;
+    padding: 20px;
+    border-radius: 8px;
+    transition: transform 0.3s;
+    text-align: center;
+}
+ 
+.product-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+ 
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+}
+ 
+.product-card h3 {
+    margin: 10px 0;
+    font-size: 20px;
+}
+ 
+.product-card p {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+ 
+.product-card button {
+    background: #000;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+ 
+  </style>
+ 
+  <h2>Our Acadamic's</h2>
+    <section class="products">
+        <div class="product-card">
+            <img src="https://st2.depositphotos.com/2466369/45089/v/450/depositphotos_450896920-stock-illustration-programming-courses-web-design-concept.jpg" alt="previous batch">
+            <h3>Previous Batch</h3>
+            <p>Our students got 100% placements in top most MNC's</p>
+            <a href="previous-batch.html">
+            <button>View</button></a>
+        </div>
+ 
+        <div class="product-card">
+            <img src="https://codingstella.com/wp-content/uploads/2024/01/Copy-of-Frontend-1-1024x791.png" alt="On-going Batch">
+            <h3>On-going Batch</h3><br><br>
+            <a href="on-going batch.html">
+            <button>View</button></a>
+        </div>
+ 
+        <div class="product-card">
+            <img src="https://miro.medium.com/v2/resize:fit:1125/1*3iXe_eV62uN8K2D2QqZ8xQ.png" alt="Up-coming batch">
+            <h3>Up-coming Batch</h3>
+            <p>To register click on below button</p>
+            <a href="Up-coming batch.html">
+            <button>Register Now</button></a>
+        </div>
+    </section>
+ 
+</body>
+</html>

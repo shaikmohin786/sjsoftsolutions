@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <title>Project 2</title>
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+      box-sizing: border-box;
+    }
+    
+    .main h2{
+        text-align: center;
+        font-size: xx-large;
+        color:black;
+    }
+
+    body{
+        overflow-x: hidden;
+    }
+   
+    p{
+        text-align: center;
+        color: dimgrey;
+        font-size:25px;
+        padding: 10px;
+    }
+
+    
+    
+    .main1{
+        color: rgb(0, 0, 0);
+        text-align: center;
+        font-size: large;
+    }
+    .button{
+       text-align: center;
+        padding-top: 30px;
+       
+ 
+    }
+    button{
+        background-color:rgb(255, 255, 255);
+        padding: 20px;
+        cursor: pointer;
+        margin-left:20px;
+        border-radius: 15px;
+       font-weight: bold;
+        font-size: 15px;
+
+        
+       
+    }
+    button:hover{
+        transform: translateY(-5px);
+        padding:30px;
+        border-radius: 10px;
+        box-shadow:0px 2px 10px black;
+        background-color:rgb(59, 128, 168);
+    }
+    .Content{
+       text-align: center;
+       font-size: x-large;
+       color: black;
+    }
+   
+     .main2{
+         display:grid;
+         grid-template-columns: repeat(3,330px);
+         grid-template-rows:repeat(3,170px);
+            gap: 10px;
+            position: static;
+            width: 100%;  
+            height: 100%;
+            justify-content: center;
+    }
+   
+    .One{
+    justify-content: center;
+    font-size: 10px;
+    background-color: skyblue;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    border-radius: 8px;
+    width: 300px;
+    height: 150px;
+    }
+    
+    .main2 p{
+        color: white;
+        margin-top: 20px;
+    }
+ 
+    .One:hover{
+            cursor: pointer;
+            transform: translateY(-10px);
+            text-align: center;
+            border-radius: 8px;
+    }
+
+    .image{
+        display: flex;
+        padding: 0;
+        margin: 0;
+        justify-content: center;
+
+        
+        
+    }
+    .image1{
+        width: 250px;
+        height: 250px;
+        margin: 20px;
+        
+     
+        
+    }
+
+
+
+
+    .topheader {
+      width: 100%;
+      height: 300px;
+      background: linear-gradient(rgba(23, 190, 216, 0.5), rgba(7, 73, 101, 0.5)), url(../Project2Institute/project2\ home.jpeg);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    padding: 30px;
+    
+    
+    }
+    .subheader{
+      display: flex;
+    }
+    .subheader h1{
+      margin: 95px;
+      margin-left: 50px;
+      font-size: 50px;
+      color: white;
+    }
+    .navbar{
+      margin: 110px;
+      font-size: 27px;
+      margin-left: 720px;
+      
+      font-weight: bold;
+      
+    }
+    
+
+     .homeheader {
+      background-color: rgba(191, 224, 244, 0.788);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 80px;
+      padding: 0 4%;
+     
+    }
+ 
+    .imgheader {
+      width: 80px;
+      height: 80px;
+    }
+ 
+    .homeheader ul {
+      display: flex;
+      list-style: none;
+    }
+ 
+    .homeheader ul li {
+      position: relative;
+      padding: 10px 30px;
+    }
+ 
+    .homeheader ul li a {
+      text-decoration: none;
+      color: black;
+   
+      font-size: 20px;
+      transition: all 0.3s;
+    }
+ 
+    .homeheader ul li a:hover {
+      color: rgb(0, 0, 0);
+    }
+ 
+    .dropdown {
+      display: none;
+      position: absolute;
+      left: 0;
+      top: 100%;
+      background-color: rgb(37, 110, 155);
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      z-index: 100;
+      overflow: hidden;
+      text-align: center;
+    }
+ 
+    .dropdown ul {
+      display: block;
+      margin: 0;
+      padding: 5px 0;
+    }
+ 
+    .dropdown ul li {
+      width: 180px;
+      padding: 10px;
+      border-bottom: 1px solid #7a9bb0;
+      transition: background-color 0.3s, color 0.3s;
+    }
+ 
+    .dropdown ul li:last-child {
+      border-bottom: none;
+    }
+ 
+    .dropdown ul li a {
+      font-size: 18px;
+      color: white;
+      display: block;
+    }
+ 
+    .dropdown ul li:hover {
+      background-color: white;
+    }
+ 
+    .dropdown ul li:hover a {
+      color: black;
+    }
+ 
+    .homeheader ul li:hover .dropdown {
+      display: block;
+    }
+
+
+
+
+.homebackimage{
+background-image:url("https://t4.ftcdn.net/jpg/03/58/10/87/240_F_358108785_rNJtmort9m65M3pft5swd7lnKJcTCB8u.jpg");
+background-size: cover;
+height:100vh;
+width:100vw;
+background-repeat: no-repeat;
+display:grid;
+place-content: center;
+ 
+ 
+}
+.homebackimageh1{
+text-align:center;
+font-size: 40px;
+color:whitesmoke;
+margin-bottom: 30px;
+ 
+}
+.scroll-container{
+overflow: hidden;
+width:100%;
+position: relative;
+}
+ 
+ 
+.scroll-content{
+display:flex;
+padding:30px;
+gap:30px;
+animation: scroll 30s linear infinite;
+ 
+}
+ 
+.homebackimagecolor{
+background-color:antiquewhite;
+width:450px;
+height:350px;
+padding:30px 30px;
+border-radius:30px;
+text-align: center;
+color:black;
+border: 2px solid black;
+flex-shrink: 0;
+display:grid;
+place-content: center;
+}
+.homebackimagecolor p{
+font-weight:200;
+font-size: 18px;
+color:black;
+
+}
+.stars{
+color:orange;
+font-size:50px;
+}
+.homebackimagecolor h1{
+font-weight:bold;
+}
+ 
+@keyframes scroll{
+0%{
+transform: translate(0%);
+}
+100%{
+transform: translate(-230%);
+}
+}
+
+
+/*------------footer--------------*/
+    footer {
+        width: 100%;
+        bottom: 0;
+        background: rgb(2, 2, 7);
+        color: white;
+        font-size: 15px;
+        font-weight: bold;
+        padding: 40px;
+      }
+    
+      .rowside {
+        width: 85%;
+        margin: 30px 100px;
+        display: flex;
+        justify-content: space-between;
+      }
+      .col-1 img{
+        width: 120px;
+        height: 120px;
+        background-color: aliceblue;
+        margin-bottom: -10px;
+        border-radius: 20px;
+        margin-left: 80px;
+      }
+      .col-2 h3{
+        margin-bottom: 50px;
+      }
+      .col-2 ul li {
+        list-style: none;
+        margin-top: 20px;
+      }
+      .col-2 ul li a {
+        text-decoration: none;
+        color: white;
+      }
+
+
+      .col-4 ul li {
+        list-style: none;
+        margin-top: 20px;
+      }
+      .col-4 ul li a {
+        text-decoration: none;
+        color: white;
+      }
+
+       .col-4 h3{
+        margin-bottom: 50px;
+      }
+
+
+        .col-3 h3{
+        margin-bottom: 50px;
+      }
+      .col-3 ul li {
+        list-style: none;
+        margin-top: 20px;
+      }
+      .col-3 ul li a {
+        text-decoration: none;
+        color: white;
+      }
+
+
+      .col-2 ul li a:hover {
+        color: white;
+      }
+
+     /* hr {
+        background-color: rgb(158, 158, 214);
+        border: none;
+        height: 3px;
+      }
+      h4{
+         margin: 10px;
+         margin-left: 170px;
+         background-color: red;
+         padding: 5px;
+         width: 36%;
+         border-radius: 10px;
+         text-align: center;
+      } */
+
+      .col-2 li {
+        transition: transform 0.5s ease;
+      }
+      .col-2 li:hover {
+        transform: translateX(8px);
+      }
+      .col-3 li {
+        transition: transform 0.5s ease;
+      }
+      .col-3 li:hover {
+        transform: translateX(8px);
+      }
+
+      .col-1{
+        margin-top: -40px;
+      }
+
+
+/*-------------------social icons---------------------------*/
+.social-icons {
+  position: fixed;
+  top: 35%;
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  z-index: 1;
+}
+
+.social-icons a {
+  color: black;
+  font-size: 20px;
+  padding: 12px;
+  border-radius: 50%;
+  text-align: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.social-icons a:hover {
+  transform: scale(1.2);
+  background: red;
+}
+
+ 
+  </style>
+</head>
+<body>
+
+
+
+    <div class="homeheader">
+    <img src="image.png" alt="image2" class="imgheader">
+    <ul>
+      <li><a href="my_cards.html">HOME</a></li>
+      <li><a href="About Us.html">ABOUT US</a></li>
+      <li>
+        <a href="#">SERVICES <i class="fas fa-caret-down"></i></a>
+        <div class="dropdown">
+          <ul>
+            <li><a href="internship.html">Intenship</a></li>
+            <li><a href="Paper Publication.html">Publication</a></li>
+            <li><a href="#">Plagiarism</a></li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <a href="#">PROJECTS <i class="fas fa-caret-down"></i></a>
+        <div class="dropdown">
+          <ul>
+            <li><a href="Project 2 java.html">JAVA</a></li>
+            <li><a href="project 2 python.html">PYTHON</a></li>
+            <li><a href="project 2 AI.html">AI</a></li>
+            <li><a href="Project 2 php.html">PHP</a></li>
+          </ul>
+        </div>
+      </li>
+      <li><a href="Contact us.html">CONTACT US</a></li>
+    </ul>
+  </div>
+
+
+
+
+    <div class="topheader">
+    <div class="subheader" >
+      <h1>Plagiarism</h1>
+    <nav class="navbar">
+      <ul style="display: flex;list-style: none; gap: 15px;">
+      <!-- <li><a href="my_cards.html" style="text-decoration: none; color: red;">Home</a></li>
+      <li><a href=""style="text-decoration: none; color:white;"> >Plagiarism</a> -->
+      </li>
+    </ul>
+  </nav>
+  </div>
+  </div>
+<br><br>
+<div class="main">
+    <h2>Plagiarism Check</h2>
+    <br>
+    <p>VIP will provide a Complete Solution for your document <br>
+        as per your University Guide lines with no plagiarism</p><br>
+</div>
+<div class="main1">
+    <h1>Plagiarisms checking for you are?</h1>
+</div>
+<div class="button">
+    <button>Research Papers</button>
+    <button>M-Tech final Documents</button>
+    <button>B-Tech final Documents</button>
+</div>
+    <div class="Content">
+    <br>
+    <br>
+    <h2>How Cloud Technologies
+    <span>Avoid Plagiarism</span> </h2>
+    <br>
+</div>
+
+<div class="main2"> 
+<div class="One">
+    <p>Understand the context</p>
+</div>
+<div class="One">
+    <p>Properly Quote and Paraphrase</p>
+</div>
+<div class="One">
+    <p>Identify what does and doesnot need to be cited</p>
+</div>
+<div class="One">
+    <p>Manage your citations</p>
+</div>
+<div class="One">
+    <p>Citing Your Own Material</p>
+</div>
+<div class="One">
+    <p>Keep track of your sources</p>
+</div>
+<div class="One">
+    <p>Referencing</p>
+</div>
+<div class="One">
+    <p>Uses plagiarism checkers</p>
+</div>
+<div class="One">
+    <p>Support plagiarism Report</p>
+</div>
+</div>
+   
+<div class="image">
+    <div class="image1">
+        <div>
+            <img src="https://venkatinnovativeprojects.com/public/assets/images/gallery/plag-pic-1.png" width="180px" height="200px">
+        </div>
+    </div>
+    <div class="image1">
+        <div>
+            <img src="https://venkatinnovativeprojects.com/public/assets/images/gallery/plag-pic-2.png" width="180px" height="200px">
+        </div>
+    </div>
+    <div class="image1">
+        <div>
+            <img src="https://venkatinnovativeprojects.com/public/assets/images/gallery/plag-pic-3.png" width="180px" height="200px">
+        </div>
+    </div>
+    <div class="image1">
+        <div>
+            <img src="https://venkatinnovativeprojects.com/public/assets/images/gallery/plag-pic-4.png" width="180px" height="200px">
+        </div>
+    </div>
+</div>
+
+ <!----------------------------social icons------------------------------>
+    <div class="social-icons">
+  <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+  <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+  <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+  <a href="https://youtube.com" target="_blank"><i class="fab fa-youtube"></i></a>
+  <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+  </div>
+
+
+
+<div class="homebackimage">
+<h1 class="homebackimageh1"><strong>What Our</strong> Clients Say</h1>
+<div class="scroll-container">
+<div class="scroll-content">
+<div class="homebackimagecolor">
+<p>"This VIP website projects was a great way to apply the concepts we've been learning in class. It helped solidify my understanding and gave me practical experience."</p>
+<span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+<h1>Sowmya</h1>
+</div>
+<div class="homebackimagecolor">
+<p>"I loved working on this VIP projects. It was a perfect balance of challenging and achievable, and I learned a lot about project management and Time-managemnet"</p>
+<span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+<h1>Rishi</h1>
+</div>
+<div class="homebackimagecolor">
+<p>"This project website was a great learning experience. It allowed me to apply theoretical knowledge to a practical scenario, and I feel much more confident in my skills now."</p>
+<span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+<h1>Suraj</h1>
+</div>
+<div class="homebackimagecolor">
+<p>"I really appreciated the hands-on approach of this project. It was challenging, but it forced me to think critically and problem-solve in real-time."</p>
+<span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+<h1>Sripathi</h1>
+ 
+</div>
+<div class="homebackimagecolor">
+<p>"This project was an eye-opener for me. It highlighted areas where I needed to improve and gave me the opportunity to develop those skills."</p>
+<span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+<h1>Arvind</h1>
+ 
+</div>
+<div class="homebackimagecolor">
+<p>"This VIP website project was incredibly rewarding. I learned a lot about time management and how to break down a complex task into manageable parts."</p>
+<span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+<h1>Meghana</h1>
+ 
+</div>
+ 
+<div class="homebackimagecolor">
+<p>"This project was an eye-opener for me. It highlighted areas where I needed to improve and gave me the opportunity to develop those skills."</p>
+<span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+<h1>Karthik</h1>
+</div>
+
+<div class="homebackimagecolor">
+<p>"This VIP website project was incredibly rewarding. I learned a lot about time management and how to break down a complex task into manageable parts."</p>
+<span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+<h1>Sanjay</h1>
+</div>
+
+<div class="homebackimagecolor">
+<p>""I loved working on this VIP projects. It was a perfect balance of challenging and achievable, and I learned a lot about project management and Time-management"</p>
+<span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+<h1>Satish</h1>
+</div>
+
+<div class="homebackimagecolor">
+<p>"I really appreciated the hands-on approach of this project. It was challenging, but it forced me to think critically and problem-solve in real-time."</p>
+<span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+<h1>Ritikesh</h1>
+</div>
+</div>
+
+
+ </div>
+</div>
+
+   <!--------------------------footer------------------->
+
+<footer>
+      <div class="rowside">
+        <div class="col-1">
+          <img src="image.png" alt="logo"/>
+          <pre>
+      
+                 Soft Solutions Projects
+ 
+                 Beside HDFC Bank lane, 
+ 
+                 Chaitanyapuri , Dilsukhnagar, 
+ 
+                 Hyderabad, Telangana 500060
+          </pre
+          >
+        </div>
+        <div class="col-2">
+          <h3>Services</h3>
+          <ul>
+            <li><a href="">Overseas Education</a></li>
+            <li><a href="">Internship</a></li>
+            <li><a href="">Plagarism</a></li>
+            <li><a href="">Paper Publications</a></li>
+          </ul>
+        </div>
+        <div class="col-3">
+          <h3>Projects</h3>
+          <ul>
+            <li><a href="">Java Projects</a></li>
+            <li><a href="">Python Projects</a></li>
+            <li><a href="">Cloud Projects</a></li>
+            <li><a href="">Data Science</a></li>
+          </ul>
+        </div>
+        <div class="col-4">
+          <h3>Contact Us</h3>
+          <ul>
+            <li>+91 93922 38421</li>
+            <li>+91 95814 24063</li>
+            <li>info@sijsoftsolutions.com</li>
+            <li>sjsoftsolutionssj@gmail.com</li>
+          </ul>
+        </div>
+      </div>
+
+      <hr class="background-color: rgb(158, 158, 214);
+        border: none;
+        height: 3px;">
+
+      <h4 style="margin: 10px;
+         margin-left: 170px;
+         background-color: red;
+         padding: 5px;
+         width: 36%;
+         border-radius: 10px;
+         text-align: center;">
+         Copyright © 2025 All Rights Reserved, Design by SJ Team</h4>
+    </footer>
+    
+</body>
+</html>
+ 
+ 
